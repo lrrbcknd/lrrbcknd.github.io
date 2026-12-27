@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CharOS — first release 29.01.2027 | Watermelon</title>
+  <meta name="description" content="CharOS is the first release from Watermelon, arriving January 29, 2027. A calm Aqua interface, honest requirements and a gallery of the real Mac OS X 10.3 Panther.">
+  <meta name="theme-color" content="#117be2">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Watermelon">
+  <meta property="og:title" content="CharOS — first release 29.01.2027 | Watermelon">
+  <meta property="og:description" content="CharOS is the first release from Watermelon, arriving January 29, 2027. A calm Aqua interface, honest requirements and a gallery of the real Mac OS X 10.3 Panther.">
+  <link rel="icon" href="assets/img/favicon.ico?v=3" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png?v=3">
+  <link rel="icon" type="image/png" sizes="256x256" href="assets/img/favicon-256.png?v=3">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=3">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cormorant-garamond-normal-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/source-sans-3-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/source-sans-3-normal-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css?v=3">
+  <link rel="stylesheet" href="css/styles.css?v=3">
+  <script src="js/app.js?v=3" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+<header class="masthead">
+  <div class="tabwrap">
+    <nav class="tabbar" aria-label="Main navigation" data-i18n-aria="navLabel">
+      <div class="tabs">
+        <a class="tab tab-brand" href="#about" aria-label="Watermelon — CharOS" data-i18n-aria="brandLabel">
+          <img src="assets/logo-wordmark.png" alt="" width="1414" height="639">
+        </a>
+        <a class="tab is-active" href="#about" aria-current="page" data-i18n="tabAbout">CharOS</a>
+        <a class="tab" href="#gallery" data-i18n="tabGallery">Gallery</a>
+        <a class="tab" href="#specs" data-i18n="tabSpecs">Specs</a>
+        <a class="tab" href="#support" data-i18n="tabSupport">Support</a>
+      </div>
+      <div class="lang" id="lang">
+        <button class="lang-btn" id="lang-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="lang-menu" aria-label="Site language: EN">
+          <img class="lang-flag" id="lang-flag" src="assets/flags/gb.svg" alt="" width="20" height="15">
+          <span class="lang-code" id="lang-code">EN</span>
+          <svg class="lang-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <ul class="lang-menu" id="lang-menu" role="menu" aria-label="Choose a language" data-i18n-aria="langMenuLabel" hidden>
+          <li role="none"><button type="button" class="lang-option" role="menuitemradio" aria-checked="false" data-lang="ru" lang="ru"><img class="lang-flag" src="assets/flags/ru.svg" alt="" width="20" height="15"><span class="lang-name">Русский</span><span class="lang-tag">RU</span><svg class="lang-check" viewBox="0 0 12 10" aria-hidden="true" focusable="false"><path d="M1 5.2l3.2 3.3L11 1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
+          <li role="none"><button type="button" class="lang-option" role="menuitemradio" aria-checked="true" data-lang="en" lang="en"><img class="lang-flag" src="assets/flags/gb.svg" alt="" width="20" height="15"><span class="lang-name">English</span><span class="lang-tag">EN</span><svg class="lang-check" viewBox="0 0 12 10" aria-hidden="true" focusable="false"><path d="M1 5.2l3.2 3.3L11 1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
+          <li role="none"><button type="button" class="lang-option" role="menuitemradio" aria-checked="false" data-lang="de" lang="de"><img class="lang-flag" src="assets/flags/de.svg" alt="" width="20" height="15"><span class="lang-name">Deutsch</span><span class="lang-tag">DE</span><svg class="lang-check" viewBox="0 0 12 10" aria-hidden="true" focusable="false"><path d="M1 5.2l3.2 3.3L11 1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
+          <li role="none"><button type="button" class="lang-option" role="menuitemradio" aria-checked="false" data-lang="es" lang="es"><img class="lang-flag" src="assets/flags/es.svg" alt="" width="20" height="15"><span class="lang-name">Español</span><span class="lang-tag">ES</span><svg class="lang-check" viewBox="0 0 12 10" aria-hidden="true" focusable="false"><path d="M1 5.2l3.2 3.3L11 1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
+          <li role="none"><button type="button" class="lang-option" role="menuitemradio" aria-checked="false" data-lang="fr" lang="fr"><img class="lang-flag" src="assets/flags/fr.svg" alt="" width="20" height="15"><span class="lang-name">Français</span><span class="lang-tag">FR</span><svg class="lang-check" viewBox="0 0 12 10" aria-hidden="true" focusable="false"><path d="M1 5.2l3.2 3.3L11 1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+  <div class="pinstripe">
+    <div class="wrap pinstripe-inner">
+      <span data-i18n="pinRelease">First release — January 29, 2027</span>
+      <span class="pinstripe-license" data-i18n="pinLicense">BSD-2 Clause License</span>
+    </div>
+  </div>
+</header>
+
+<div class="ticker-wrap wrap">
+  <div class="ticker">
+    <span class="ticker-tag" data-i18n="tickerLabel">Hot News</span>
+    <span class="ticker-text"><span id="ticker-news" data-i18n="tickerNews">CharOS arrives on January 29, 2027.</span><span class="ticker-count" id="ticker-count"><span class="ticker-dot" aria-hidden="true">·</span><span id="countdown"></span></span></span>
+  </div>
+</div>
+
+<main id="main">
+  <section class="hero" id="about" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-stage">
+        <svg class="connectors" viewBox="0 0 1120 380" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <g fill="none" stroke="#9aa8b7" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="0.1 6.6">
+            <path d="M352.5 94 L476 150"/>
+            <path d="M767.5 94 L644 150"/>
+            <path d="M352.5 294 L476 238"/>
+            <path d="M767.5 294 L644 238"/>
+          </g>
+          <g fill="#ffffff" stroke="#8c9bab" stroke-width="2">
+            <circle cx="352.5" cy="94" r="3.4"/>
+            <circle cx="767.5" cy="94" r="3.4"/>
+            <circle cx="352.5" cy="294" r="3.4"/>
+            <circle cx="767.5" cy="294" r="3.4"/>
+          </g>
+        </svg>
+        <div class="hero-product" aria-hidden="true">
+          <img class="charos-icon" src="assets/charos-icon.png" width="320" height="320" alt="">
+        </div>
+        <ul class="callouts">
+          <li class="callout"><span class="callout-kicker" data-i18n="c1k">Interface</span><span class="callout-value">Aqua UI</span></li>
+          <li class="callout"><span class="callout-kicker" data-i18n="c2k">Release</span><span class="callout-value">29.01.2027</span></li>
+          <li class="callout"><span class="callout-kicker" data-i18n="c3k">Minimum</span><span class="callout-value" data-i18n="c3t">900 MHz · 512 MB</span></li>
+          <li class="callout"><span class="callout-kicker" data-i18n="c4k">Recommended</span><span class="callout-value" data-i18n="c4t">2.5 GHz · 6 GB</span></li>
+        </ul>
+      </div>
+      <p class="hero-eyebrow" data-i18n="heroEyebrow">First release · 29.01.2027</p>
+      <h1 class="hero-title" id="hero-title" data-i18n="heroTitle">The new CharOS.</h1>
+      <p class="hero-lede" data-i18n="heroLede">CharOS is Watermelon’s first step: an operating system without the clutter. A calm Aqua interface, honest requirements and only what helps you work.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#gallery" data-i18n="ctaGallery">View gallery</a>
+        <a class="btn btn-secondary" href="#specs" data-i18n="ctaSpecs">Specifications</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="promos" aria-labelledby="promos-title">
+    <div class="wrap">
+      <h2 class="sr-only" id="promos-title" data-i18n="promosLabel">CharOS at a glance</h2>
+      <div class="promo-grid">
+        <article class="promo">
+          <div class="promo-icon" aria-hidden="true">
+            <img src="assets/charos-icon.png" alt="" width="60" height="60">
+          </div>
+          <div class="promo-copy">
+            <h3 class="promo-title" data-i18n="card1t">First release</h3>
+            <p class="promo-body" data-i18n="card1b">CharOS ships on January 29, 2027. The date is already in the calendar.</p>
+            <a class="promo-link" href="#gallery"><span data-i18n="more">Learn more ›</span><span class="sr-only" data-i18n="card1sr"> — about the first release</span></a>
+          </div>
+        </article>
+
+        <article class="promo">
+          <div class="promo-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" focusable="false">
+              <defs>
+                <linearGradient id="c2bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#e4e9ee"/><stop offset="0.51" stop-color="#d3dae2"/><stop offset="1" stop-color="#eef1f4"/></linearGradient>
+                <linearGradient id="c2btn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9bd6fd"/><stop offset="0.45" stop-color="#48a4f4"/><stop offset="0.5" stop-color="#0d6cd2"/><stop offset="1" stop-color="#2b8bea"/></linearGradient>
+              </defs>
+              <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#c2bg)"/>
+              <rect x="3.5" y="3.5" width="57" height="57" rx="13.5" fill="none" stroke="#8f9caa" stroke-opacity="0.55" stroke-width="1.4"/>
+              <rect x="9" y="24" width="46" height="16" rx="8" fill="url(#c2btn)" stroke="#0a58b4" stroke-width="1.4"/>
+              <path d="M12 29c4-3.2 22-4.6 34-3.4 4 .4 6.4 1.4 7.4 2.6-6 2.6-33 3.4-41.4.8Z" fill="#ffffff" opacity="0.55"/>
+              <circle cx="46" cy="32" r="2.1" fill="#ffffff" opacity="0.9"/>
+              <circle cx="17" cy="17" r="3.2" fill="#ffffff" opacity="0.9"/>
+              <circle cx="17" cy="17" r="1.4" fill="#2f9a5b"/>
+            </svg>
+          </div>
+          <div class="promo-copy">
+            <h3 class="promo-title" data-i18n="card2t">Aqua interface</h3>
+            <p class="promo-body" data-i18n="card2b">Glass buttons, soft shadows and nothing extra. Inspired by Mac OS X 10.3 Panther.</p>
+            <a class="promo-link" href="#gallery"><span data-i18n="more">Learn more ›</span><span class="sr-only" data-i18n="card2sr"> — about the Aqua interface</span></a>
+          </div>
+        </article>
+
+        <article class="promo">
+          <div class="promo-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" focusable="false">
+              <defs>
+                <linearGradient id="c3bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbfcfd"/><stop offset="0.5" stop-color="#dde3e9"/><stop offset="1" stop-color="#bcc6d0"/></linearGradient>
+              </defs>
+              <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#c3bg)"/>
+              <path d="M2 17C2 8.7 8.7 2 17 2h30c8.3 0 15 6.7 15 15v6c-10 4-22 6-32 6S11 27 2 23Z" fill="#ffffff" opacity="0.55"/>
+              <rect x="3.5" y="3.5" width="57" height="57" rx="13.5" fill="none" stroke="#8f9caa" stroke-opacity="0.6" stroke-width="1.4"/>
+              <path d="M15 42a17 17 0 0 1 34 0" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+              <path d="M15 42a17 17 0 0 1 34 0" fill="none" stroke="#4a5866" stroke-width="3" stroke-linecap="round"/>
+              <path d="M25 31.5l1.5 2.4M39 31.5l-1.5 2.4M32 28v2.8" stroke="#4a5866" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M32 42l-8-11.5" stroke="#1278e0" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="32" cy="42" r="3.2" fill="#2b3a48" stroke="#ffffff" stroke-width="1.4"/>
+            </svg>
+          </div>
+          <div class="promo-copy">
+            <h3 class="promo-title" data-i18n="card3t">Minimum</h3>
+            <p class="promo-body" data-i18n="card3b">900 MHz, 512 MB of memory and 3 GB of disk. Modest — and enough to get started.</p>
+            <a class="promo-link" href="#specs"><span data-i18n="more">Learn more ›</span><span class="sr-only" data-i18n="card3sr"> — about minimum requirements</span></a>
+          </div>
+        </article>
+
+        <article class="promo">
+          <div class="promo-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" focusable="false">
+              <defs>
+                <linearGradient id="c4bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4eb6fa"/><stop offset="0.5" stop-color="#117be2"/><stop offset="1" stop-color="#2f9a5b"/></linearGradient>
+              </defs>
+              <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#c4bg)"/>
+              <path d="M2 17C2 8.7 8.7 2 17 2h30c8.3 0 15 6.7 15 15v4c-9 4-20 6-30 6S11 25 2 21Z" fill="#ffffff" opacity="0.22"/>
+              <rect x="3.5" y="3.5" width="57" height="57" rx="13.5" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.6"/>
+              <path d="M14 42a18 18 0 0 1 36 0" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+              <path d="M14 42a18 18 0 0 1 36 0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+              <path d="M24.5 31l1.5 2.5M39.5 31l-1.5 2.5M32 27.5v3" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M32 42l9-12" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="32" cy="42" r="3.3" fill="#ffffff"/>
+              <circle cx="32" cy="42" r="1.3" fill="#117be2"/>
+              <path d="M46 18c4-4 8-4 11-3 0 4-2 8-7 9-1.5.3-3 .1-4.3-.8.2-1.8.5-3.5 1.3-5.2Z" fill="#d9f6d6" opacity="0.9"/>
+            </svg>
+          </div>
+          <div class="promo-copy">
+            <h3 class="promo-title" data-i18n="card4t">Recommended</h3>
+            <p class="promo-body" data-i18n="card4b">2.5 GHz, 6 GB of memory and 64 GB of disk — so CharOS can run at full tilt.</p>
+            <a class="promo-link" href="#specs"><span data-i18n="more">Learn more ›</span><span class="sr-only" data-i18n="card4sr"> — about recommended requirements</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section gallery" id="gallery" aria-labelledby="gal-title">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="kicker" data-i18n="galKicker">Gallery</p>
+        <h2 class="section-title" id="gal-title" data-i18n="galTitle">The Aqua spirit</h2>
+        <p class="section-intro" data-i18n="galIntro">CharOS inherits the calm and glassy clarity of Mac OS X 10.3 Panther. These are real screenshots of that system — not a simulation.</p>
+      </header>
+      <div class="shots">
+        <figure class="shot">
+          <a class="shot-media" href="assets/screens/panther-desktop.webp" target="_blank" rel="noopener" aria-label="Open full-size screenshot" data-i18n-aria="shotOpen">
+            <img src="assets/screens/panther-desktop.webp" width="1600" height="1280" alt="Mac OS X 10.3 Panther desktop: blue wallpaper, menu bar and Dock" data-i18n-alt="shot1alt">
+            <span class="shot-zoom" aria-hidden="true">↗</span>
+          </a>
+          <figcaption class="shot-cap">
+            <h3 class="shot-title" data-i18n="shot1t">Desktop</h3>
+            <p class="shot-desc" data-i18n="shot1d">Wallpaper, menu bar and Dock — that was the Panther desktop.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <a class="shot-media" href="assets/screens/panther-about.webp" target="_blank" rel="noopener" aria-label="Open full-size screenshot" data-i18n-aria="shotOpen">
+            <img src="assets/screens/panther-about.webp" width="1600" height="1280" alt="The About This Mac window in Mac OS X 10.3 Panther" data-i18n-alt="shot2alt">
+            <span class="shot-zoom" aria-hidden="true">↗</span>
+          </a>
+          <figcaption class="shot-cap">
+            <h3 class="shot-title" data-i18n="shot2t">About This Mac</h3>
+            <p class="shot-desc" data-i18n="shot2d">A small window with the system version, processor and memory.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <a class="shot-media" href="assets/screens/panther-ichat.webp" target="_blank" rel="noopener" aria-label="Open full-size screenshot" data-i18n-aria="shotOpen">
+            <img src="assets/screens/panther-ichat.webp" width="1500" height="1019" alt="iChat AV windows in Mac OS X 10.3 Panther: buddy list and video settings" data-i18n-alt="shot3alt">
+            <span class="shot-zoom" aria-hidden="true">↗</span>
+          </a>
+          <figcaption class="shot-cap">
+            <h3 class="shot-title">iChat AV</h3>
+            <p class="shot-desc" data-i18n="shot3d">Video calls and a buddy list — glassy windows and lively icons.</p>
+          </figcaption>
+        </figure>
+      </div>
+      <p class="gal-note" data-i18n="galNote">The screenshots show the real Mac OS X 10.3 Panther (Apple Computer, Inc., 2003), not a CharOS simulation. Source: 512 Pixels.</p>
+    </div>
+  </section>
+
+  <section class="section specs" id="specs" aria-labelledby="specs-title">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="kicker" data-i18n="specsKicker">Specifications</p>
+        <h2 class="section-title" id="specs-title" data-i18n="specsTitle">Modest and honest</h2>
+        <p class="section-intro" data-i18n="specsIntro">What CharOS asks of your computer. No mystery: everything you need to know before installing.</p>
+      </header>
+      <div class="specs-grid">
+        <article class="spec-card spec-min" aria-labelledby="spec-min-title">
+          <header class="spec-head">
+            <h3 class="spec-title" id="spec-min-title" data-i18n="specMin">Minimum</h3>
+            <span class="spec-note" data-i18n="specMinNote">Just to get running</span>
+          </header>
+          <dl class="spec-list">
+            <div class="spec-row">
+              <dt class="spec-key"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect x="5" y="5" width="10" height="10" rx="2"/><rect x="8.2" y="8.2" width="3.6" height="3.6" rx="0.6"/><path d="M8 2v3M12 2v3M8 15v3M12 15v3M2 8h3M2 12h3M15 8h3M15 12h3"/></svg>CPU</dt>
+              <dd class="spec-val" data-i18n="minCpu">900 MHz</dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-key"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect x="2.5" y="4.5" width="15" height="9.5" rx="1.8"/><path d="M7 17.5h6M10 14v3.5"/></svg>GPU</dt>
+              <dd class="spec-val" data-i18n="gpu">No info</dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-key"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect x="2.5" y="6" width="15" height="7.5" rx="1.5"/><path d="M5.5 13.5V17M8.5 13.5V17M11.5 13.5V17M14.5 13.5V17M6 9.2v1.6M9 9.2v1.6M12 9.2v1.6"/></svg>RAM</dt>
+              <dd class="spec-val" data-i18n="minRam">512 MB</dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-key"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="7.2"/><circle cx="10" cy="10" r="2.1"/></svg>DISK</dt>
+              <dd class="spec-val" data-i18n="minDisk">3 GB</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="spec-card spec-rec" aria-labelledby="spec-rec-title">
+          <header class="spec-head">
+            <h3 class="spec-title" id="spec-rec-title" data-i18n="specRec">Recommended</h3>
+            <span class="spec-note" data-i18n="specRecNote">To work comfortably</span>
+          </header>
+          <dl class="spec-list">
+            <div class="spec-row">
+              <dt class="spec-key"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect x="5" y="5" width="10" height="10" rx="2"/><rect x="8.2" y="8.2" width="3.6" height="3.6" rx="0.6"/><path d="M8 2v3M12 2v3M8 15v3M12 15v3M2 8h3M2 12h3M15 8h3M15 12h3"/></svg>CPU</dt>
+              <dd class="spec-val" data-i18n="recCpu">2.5 GHz</dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-key"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect x="2.5" y="4.5" width="15" height="9.5" rx="1.8"/><path d="M7 17.5h6M10 14v3.5"/></svg>GPU</dt>
+              <dd class="spec-val" data-i18n="gpu">No info</dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-key"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect x="2.5" y="6" width="15" height="7.5" rx="1.5"/><path d="M5.5 13.5V17M8.5 13.5V17M11.5 13.5V17M14.5 13.5V17M6 9.2v1.6M9 9.2v1.6M12 9.2v1.6"/></svg>RAM</dt>
+              <dd class="spec-val" data-i18n="recRam">6 GB</dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-key"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="7.2"/><circle cx="10" cy="10" r="2.1"/></svg>DISK</dt>
+              <dd class="spec-val" data-i18n="recDisk">64 GB</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+      <p class="spec-foot" data-i18n="specFoot">* The GPU row is listed as no info in CharOS’s requirements.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="support">
+  <div class="footer-stripe" aria-hidden="true"></div>
+  <div class="wrap footer-inner">
+    <a class="footer-logo" href="#about" data-i18n-aria="brandLabel" aria-label="Watermelon — CharOS">
+      <img src="assets/charos-lockup.png" width="184" height="196" alt="CharOS — an operating system by Watermelon" data-i18n-alt="charLogoAlt">
+    </a>
+    <nav class="footer-nav-wrap" aria-label="Footer navigation" data-i18n-aria="footNavLabel">
+      <ul class="footer-nav">
+        <li><a href="#about" data-i18n="tabAbout">CharOS</a></li>
+        <li><a href="#gallery" data-i18n="tabGallery">Gallery</a></li>
+        <li><a href="#specs" data-i18n="tabSpecs">Specs</a></li>
+        <li><a href="#support" data-i18n="tabSupport">Support</a></li>
+      </ul>
+    </nav>
+    <div class="footer-support">
+      <p class="kicker" data-i18n="footSupportK">Support</p>
+      <h2 class="footer-title" data-i18n="footSupportT">Have a question?</h2>
+      <p class="footer-text" data-i18n="footSupportB">Follow Watermelon on Reddit and GitHub — that’s also where to ask about CharOS.</p>
+    </div>
+    <p class="footer-legal" data-i18n="footLegal">© 2026 Watermelon. CharOS is Watermelon’s first project. All rights reserved.</p>
+    <p class="footer-legal" data-i18n="footLicense">All Watermelon projects are released under the BSD-2 Clause License.</p>
+    <p class="footer-legal footer-credit" data-i18n="footCredit">Mac OS X 10.3 Panther screenshots: Apple Computer, Inc. (2003), via 512 Pixels.</p>
+    <hr class="footer-rule">
+    <div class="footer-maker">
+      <img src="assets/logo-full.webp" width="150" height="88" alt="Watermelon — Minimalism - real confused style" data-i18n-alt="footLogoAlt">
+    </div>
+    <div class="footer-meta-block">
+      <p class="footer-meta">Reddit: <a href="https://www.reddit.com/user/larrybackend/" target="_blank" rel="noopener noreferrer">@larrybackend</a></p>
+      <p class="footer-meta">Github: <a href="https://github.com/lrrbcknd" target="_blank" rel="noopener noreferrer">@lrrbcknd</a></p>
+      <p class="footer-meta">All projects of Watermelon secured by BSD-2 Clause License.</p>
+      <p class="footer-meta footer-love">i love dumplings &lt;3</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
