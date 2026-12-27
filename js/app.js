@@ -12,6 +12,14 @@
     ru: {
       metaTitle: 'CharOS — первый релиз 29.01.2027 | Watermelon',
       metaDesc: 'CharOS — первый релиз Watermelon 29 января 2027 года. Спокойный Aqua-интерфейс, честные требования и галерея настоящей Mac OS X 10.3 Panther.',
+      metaGalleryTitle: 'Галерея — CharOS | Watermelon',
+      metaGalleryDesc: 'Настоящие снимки Mac OS X 10.3 Panther: рабочий стол, «О системе» и iChat AV — дух Aqua, вдохновивший CharOS, а не эмуляция.',
+      metaSpecsTitle: 'Характеристики — CharOS | Watermelon',
+      metaSpecsDesc: 'Системные требования CharOS: минимум 900 МГц, 512 МБ памяти и 3 ГБ на диске; рекомендуется 2,5 ГГц, 6 ГБ памяти и 64 ГБ на диске.',
+      metaSupportTitle: 'Поддержка — CharOS | Watermelon',
+      metaSupportDesc: 'Связаться с Watermelon по вопросам CharOS: Reddit — @larrybackend, GitHub — @lrrbcknd.',
+      supportRedditNote: 'Новости, обновления и вопросы о CharOS.',
+      supportGithubNote: 'Проекты Watermelon, код и сообщения об ошибках.',
       skip: 'Перейти к содержанию', navLabel: 'Основная навигация', brandLabel: 'Watermelon — CharOS',
       tabAbout: 'CharOS', tabGallery: 'Галерея', tabSpecs: 'Характеристики', tabSupport: 'Поддержка',
       langLabel: 'Язык сайта', langMenuLabel: 'Выберите язык',
@@ -60,6 +68,14 @@
     en: {
       metaTitle: 'CharOS — first release 29.01.2027 | Watermelon',
       metaDesc: 'CharOS is the first release from Watermelon, arriving January 29, 2027. A calm Aqua interface, honest requirements and a gallery of the real Mac OS X 10.3 Panther.',
+      metaGalleryTitle: 'Gallery — CharOS | Watermelon',
+      metaGalleryDesc: 'Real Mac OS X 10.3 Panther screenshots: desktop, About This Mac and iChat AV — the Aqua spirit that inspired CharOS, not a simulation.',
+      metaSpecsTitle: 'Specifications — CharOS | Watermelon',
+      metaSpecsDesc: 'CharOS system requirements: minimum 900 MHz, 512 MB RAM and 3 GB disk; recommended 2.5 GHz, 6 GB RAM and 64 GB disk.',
+      metaSupportTitle: 'Support — CharOS | Watermelon',
+      metaSupportDesc: 'Contact Watermelon about CharOS on Reddit at @larrybackend or GitHub at @lrrbcknd.',
+      supportRedditNote: 'News, updates and questions about CharOS.',
+      supportGithubNote: 'Watermelon projects, code and bug reports.',
       skip: 'Skip to content', navLabel: 'Main navigation', brandLabel: 'Watermelon — CharOS',
       tabAbout: 'CharOS', tabGallery: 'Gallery', tabSpecs: 'Specs', tabSupport: 'Support',
       langLabel: 'Site language', langMenuLabel: 'Choose a language',
@@ -108,6 +124,14 @@
     de: {
       metaTitle: 'CharOS — erste Version am 29.01.2027 | Watermelon',
       metaDesc: 'CharOS ist die erste Version von Watermelon und erscheint am 29. Januar 2027. Ruhige Aqua-Oberfläche, ehrliche Anforderungen und eine Galerie des echten Mac OS X 10.3 Panther.',
+      metaGalleryTitle: 'Galerie — CharOS | Watermelon',
+      metaGalleryDesc: 'Echte Screenshots von Mac OS X 10.3 Panther: Schreibtisch, „Über diesen Mac“ und iChat AV — der Aqua-Geist, der CharOS inspirierte, keine Simulation.',
+      metaSpecsTitle: 'Technische Daten — CharOS | Watermelon',
+      metaSpecsDesc: 'Systemanforderungen von CharOS: mindestens 900 MHz, 512 MB RAM und 3 GB Speicher; empfohlen 2,5 GHz, 6 GB RAM und 64 GB Speicher.',
+      metaSupportTitle: 'Support — CharOS | Watermelon',
+      metaSupportDesc: 'Kontakt zu Watermelon rund um CharOS: Reddit @larrybackend, GitHub @lrrbcknd.',
+      supportRedditNote: 'Neuigkeiten, Updates und Fragen zu CharOS.',
+      supportGithubNote: 'Watermelon-Projekte, Code und Fehlerberichte.',
       skip: 'Zum Inhalt springen', navLabel: 'Hauptnavigation', brandLabel: 'Watermelon — CharOS',
       tabAbout: 'CharOS', tabGallery: 'Galerie', tabSpecs: 'Technik', tabSupport: 'Support',
       langLabel: 'Sprache der Website', langMenuLabel: 'Sprache wählen',
@@ -156,6 +180,14 @@
     es: {
       metaTitle: 'CharOS — primer lanzamiento 29.01.2027 | Watermelon',
       metaDesc: 'CharOS es el primer lanzamiento de Watermelon, el 29 de enero de 2027. Una serena interfaz Aqua, requisitos honestos y una galería del auténtico Mac OS X 10.3 Panther.',
+      metaGalleryTitle: 'Galería — CharOS | Watermelon',
+      metaGalleryDesc: 'Capturas reales de Mac OS X 10.3 Panther: escritorio, «About This Mac» e iChat AV — el espíritu Aqua que inspiró CharOS, no una simulación.',
+      metaSpecsTitle: 'Especificaciones — CharOS | Watermelon',
+      metaSpecsDesc: 'Requisitos de CharOS: mínimo 900 MHz, 512 MB de RAM y 3 GB de disco; recomendado 2,5 GHz, 6 GB de RAM y 64 GB de disco.',
+      metaSupportTitle: 'Soporte — CharOS | Watermelon',
+      metaSupportDesc: 'Contacta con Watermelon sobre CharOS: Reddit @larrybackend, GitHub @lrrbcknd.',
+      supportRedditNote: 'Noticias, novedades y preguntas sobre CharOS.',
+      supportGithubNote: 'Proyectos de Watermelon, código e incidencias.',
       skip: 'Saltar al contenido', navLabel: 'Navegación principal', brandLabel: 'Watermelon — CharOS',
       tabAbout: 'CharOS', tabGallery: 'Galería', tabSpecs: 'Especificaciones', tabSupport: 'Soporte',
       langLabel: 'Idioma del sitio', langMenuLabel: 'Elige un idioma',
@@ -204,6 +236,14 @@
     fr: {
       metaTitle: 'CharOS — première version le 29.01.2027 | Watermelon',
       metaDesc: 'CharOS est la première version de Watermelon, attendue le 29 janvier 2027. Une interface Aqua sereine, des prérequis honnêtes et une galerie du véritable Mac OS X 10.3 Panther.',
+      metaGalleryTitle: 'Galerie — CharOS | Watermelon',
+      metaGalleryDesc: 'De véritables captures de Mac OS X 10.3 Panther : bureau, « About This Mac » et iChat AV — l’esprit Aqua qui a inspiré CharOS, pas une simulation.',
+      metaSpecsTitle: 'Caractéristiques — CharOS | Watermelon',
+      metaSpecsDesc: 'Configuration requise pour CharOS : minimum 900 MHz, 512 Mo de RAM et 3 Go de disque ; recommandé 2,5 GHz, 6 Go de RAM et 64 Go de disque.',
+      metaSupportTitle: 'Support — CharOS | Watermelon',
+      metaSupportDesc: 'Contacter Watermelon au sujet de CharOS : Reddit @larrybackend, GitHub @lrrbcknd.',
+      supportRedditNote: 'Actualités, mises à jour et questions sur CharOS.',
+      supportGithubNote: 'Projets Watermelon, code et signalements de bugs.',
       skip: 'Aller au contenu', navLabel: 'Navigation principale', brandLabel: 'Watermelon — CharOS',
       tabAbout: 'CharOS', tabGallery: 'Galerie', tabSpecs: 'Caractéristiques', tabSupport: 'Assistance',
       langLabel: 'Langue du site', langMenuLabel: 'Choisissez une langue',
@@ -333,11 +373,16 @@
     currentLang = lang;
     var dict = I18N[lang];
 
+    var page = (document.body && document.body.getAttribute('data-page')) || 'about';
+    var pageKey = page.charAt(0).toUpperCase() + page.slice(1);
+    var metaTitle = page === 'about' ? dict.metaTitle : (dict['meta' + pageKey + 'Title'] || dict.metaTitle);
+    var metaDesc = page === 'about' ? dict.metaDesc : (dict['meta' + pageKey + 'Desc'] || dict.metaDesc);
+
     document.documentElement.lang = lang;
-    document.title = dict.metaTitle;
-    setMeta('meta[name="description"]', 'content', dict.metaDesc);
-    setMeta('meta[property="og:title"]', 'content', dict.metaTitle);
-    setMeta('meta[property="og:description"]', 'content', dict.metaDesc);
+    document.title = metaTitle;
+    setMeta('meta[name="description"]', 'content', metaDesc);
+    setMeta('meta[property="og:title"]', 'content', metaTitle);
+    setMeta('meta[property="og:description"]', 'content', metaDesc);
 
     var nodes = document.querySelectorAll('[data-i18n]');
     for (var i = 0; i < nodes.length; i++) {
@@ -474,24 +519,19 @@
     initMenu();
     window.setInterval(function () { updateCountdown(currentLang); }, 30000);
 
-    /* The active tab follows the section in view. */
-    var tabLinks = Array.prototype.slice.call(document.querySelectorAll('.tabs .tab:not(.tab-brand)[href^="#"]'));
-    var targets = tabLinks.map(function (a) { return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
-    if ('IntersectionObserver' in window && targets.length === tabLinks.length) {
-      var setActive = function (id) {
-        tabLinks.forEach(function (a) {
-          var on = a.getAttribute('href') === '#' + id;
-          a.classList.toggle('is-active', on);
-          if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
-        });
-      };
-      var observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) setActive(entry.target.id);
-        });
-      }, { rootMargin: '-42% 0px -52% 0px', threshold: 0 });
-      targets.forEach(function (t) { observer.observe(t); });
-    }
+    /* Keep the active tab visible when the tab strip overflows on small screens. */
+    var keepActiveTabVisible = function () {
+      var tabsEl = document.querySelector('.tabs');
+      var activeTab = tabsEl && tabsEl.querySelector('.tab.is-active');
+      if (!tabsEl || !activeTab) return;
+      var tabsRect = tabsEl.getBoundingClientRect();
+      var tabRect = activeTab.getBoundingClientRect();
+      var tabLeft = tabRect.left - tabsRect.left + tabsEl.scrollLeft;
+      tabsEl.scrollLeft = Math.max(0, tabLeft - (tabsEl.clientWidth - activeTab.offsetWidth) / 2);
+    };
+    keepActiveTabVisible();
+    window.addEventListener('load', keepActiveTabVisible);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(keepActiveTabVisible);
   }
 
   if (typeof document !== 'undefined') {

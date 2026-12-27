@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Specifications — CharOS | Watermelon</title>
+  <meta name="description" content="CharOS system requirements: minimum 900 MHz, 512 MB RAM and 3 GB disk; recommended 2.5 GHz, 6 GB RAM and 64 GB disk.">
+  <meta name="theme-color" content="#117be2">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Watermelon">
+  <meta property="og:title" content="Specifications — CharOS | Watermelon">
+  <meta property="og:description" content="CharOS system requirements: minimum 900 MHz, 512 MB RAM and 3 GB disk; recommended 2.5 GHz, 6 GB RAM and 64 GB disk.">
+  <link rel="icon" href="assets/img/favicon.ico?v=3" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png?v=3">
+  <link rel="icon" type="image/png" sizes="256x256" href="assets/img/favicon-256.png?v=3">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=3">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cormorant-garamond-normal-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/source-sans-3-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/source-sans-3-normal-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css?v=4">
+  <link rel="stylesheet" href="css/styles.css?v=4">
+  <script src="js/app.js?v=6" defer></script>
+</head>
+<body data-page="specs">
+<a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+<header class="masthead">
+  <div class="tabwrap">
+    <nav class="tabbar" aria-label="Main navigation" data-i18n-aria="navLabel">
+      <div class="tabs">
+        <a class="tab tab-brand" href="index.html" aria-label="Watermelon — CharOS" data-i18n-aria="brandLabel">
+          <img src="assets/logo-wordmark.png" alt="" width="1414" height="639">
+        </a>
+        <a class="tab" href="index.html" data-i18n="tabAbout">CharOS</a>
+        <a class="tab" href="gallery.html" data-i18n="tabGallery">Gallery</a>
+        <a class="tab is-active" href="specs.html" aria-current="page" data-i18n="tabSpecs">Specs</a>
+        <a class="tab" href="support.html" data-i18n="tabSupport">Support</a>
+      </div>
+      <div class="lang" id="lang">
+        <button class="lang-btn" id="lang-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="lang-menu" aria-label="Site language: EN">
+          <img class="lang-flag" id="lang-flag" src="assets/flags/gb.svg" alt="" width="20" height="15">
+          <span class="lang-code" id="lang-code">EN</span>
+          <svg class="lang-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <ul class="lang-menu" id="lang-menu" role="menu" aria-label="Choose a language" data-i18n-aria="langMenuLabel" hidden>
+          <li role="none"><button type="button" class="lang-option" role="menuitemradio" aria-checked="false" data-lang="ru" lang="ru"><img class="lang-flag" src="assets/flags/ru.svg" alt="" width="20" height="15"><span class="lang-name">Русский</span><span class="lang-tag">RU</span><svg class="lang-check" viewBox="0 0 12 10" aria-hidden="true" focusable="false"><path d="M1 5.2l3.2 3.3L11 1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
+          <li role="none"><button type="button" class="lang-option" role="menuitemradio" aria-checked="true" data-lang="en" lang="en"><img class="lang-flag" src="assets/flags/gb.svg" alt="" width="20" height="15"><span class="lang-name">English</span><span class="lang-tag">EN</span><svg class="lang-check" viewBox="0 0 12 10" aria-hidden="true" focusable="false"><path d="M1 5.2l3.2 3.3L11 1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
+          <li role="none"><button type="button" class="lang-option" role="menuitemradio" aria-checked="false" data-lang="de" lang="de"><img class="lang-flag" src="assets/flags/de.svg" alt="" width="20" height="15"><span class="lang-name">Deutsch</span><span class="lang-tag">DE</span><svg class="lang-check" viewBox="0 0 12 10" aria-hidden="true" focusable="false"><path d="M1 5.2l3.2 3.3L11 1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
+          <li role="none"><button type="button" class="lang-option" role="menuitemradio" aria-checked="false" data-lang="es" lang="es"><img class="lang-flag" src="assets/flags/es.svg" alt="" width="20" height="15"><span class="lang-name">Español</span><span class="lang-tag">ES</span><svg class="lang-check" viewBox="0 0 12 10" aria-hidden="true" focusable="false"><path d="M1 5.2l3.2 3.3L11 1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
+          <li role="none"><button type="button" class="lang-option" role="menuitemradio" aria-checked="false" data-lang="fr" lang="fr"><img class="lang-flag" src="assets/flags/fr.svg" alt="" width="20" height="15"><span class="lang-name">Français</span><span class="lang-tag">FR</span><svg class="lang-check" viewBox="0 0 12 10" aria-hidden="true" focusable="false"><path d="M1 5.2l3.2 3.3L11 1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+  <div class="pinstripe">
+    <div class="wrap pinstripe-inner">
+      <span data-i18n="pinRelease">First release — January 29, 2027</span>
+      <span class="pinstripe-license" data-i18n="pinLicense">BSD-2 Clause License</span>
+    </div>
+  </div>
+</header>
+
+<div class="ticker-wrap wrap">
+  <div class="ticker">
+    <span class="ticker-tag" data-i18n="tickerLabel">Hot News</span>
+    <span class="ticker-text"><span id="ticker-news" data-i18n="tickerNews">CharOS arrives on January 29, 2027.</span><span class="ticker-count" id="ticker-count"><span class="ticker-dot" aria-hidden="true">·</span><span id="countdown"></span></span></span>
+  </div>
+</div>
+
+<main id="main" class="page">
+  <section class="section page-section specs" id="specs" aria-labelledby="specs-title">
+    <div class="wrap">
+      <header class="section-head page-head">
+        <p class="kicker" data-i18n="specsKicker">Specifications</p>
+        <h1 class="section-title" id="specs-title" data-i18n="specsTitle">Modest and honest</h1>
+        <p class="section-intro" data-i18n="specsIntro">What CharOS asks of your computer. No mystery: everything you need to know before installing.</p>
+      </header>
+      <div class="specs-grid">
+        <article class="spec-card spec-min" aria-labelledby="spec-min-title">
+          <header class="spec-head">
+            <h2 class="spec-title" id="spec-min-title" data-i18n="specMin">Minimum</h2>
+            <span class="spec-note" data-i18n="specMinNote">Just to get running</span>
+          </header>
+          <dl class="spec-list">
+            <div class="spec-row">
+              <dt class="spec-key"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect x="5" y="5" width="10" height="10" rx="2"/><rect x="8.2" y="8.2" width="3.6" height="3.6" rx="0.6"/><path d="M8 2v3M12 2v3M8 15v3M12 15v3M2 8h3M2 12h3M15 8h3M15 12h3"/></svg>CPU</dt>
+              <dd class="spec-val" data-i18n="minCpu">900 MHz</dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-key"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect x="2.5" y="4.5" width="15" height="9.5" rx="1.8"/><path d="M7 17.5h6M10 14v3.5"/></svg>GPU</dt>
+              <dd class="spec-val" data-i18n="gpu">No info</dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-key"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect x="2.5" y="6" width="15" height="7.5" rx="1.5"/><path d="M5.5 13.5V17M8.5 13.5V17M11.5 13.5V17M14.5 13.5V17M6 9.2v1.6M9 9.2v1.6M12 9.2v1.6"/></svg>RAM</dt>
+              <dd class="spec-val" data-i18n="minRam">512 MB</dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-key"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="7.2"/><circle cx="10" cy="10" r="2.1"/></svg>DISK</dt>
+              <dd class="spec-val" data-i18n="minDisk">3 GB</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="spec-card spec-rec" aria-labelledby="spec-rec-title">
+          <header class="spec-head">
+            <h2 class="spec-title" id="spec-rec-title" data-i18n="specRec">Recommended</h2>
+            <span class="spec-note" data-i18n="specRecNote">To work comfortably</span>
+          </header>
+          <dl class="spec-list">
+            <div class="spec-row">
+              <dt class="spec-key"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect x="5" y="5" width="10" height="10" rx="2"/><rect x="8.2" y="8.2" width="3.6" height="3.6" rx="0.6"/><path d="M8 2v3M12 2v3M8 15v3M12 15v3M2 8h3M2 12h3M15 8h3M15 12h3"/></svg>CPU</dt>
+              <dd class="spec-val" data-i18n="recCpu">2.5 GHz</dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-key"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect x="2.5" y="4.5" width="15" height="9.5" rx="1.8"/><path d="M7 17.5h6M10 14v3.5"/></svg>GPU</dt>
+              <dd class="spec-val" data-i18n="gpu">No info</dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-key"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect x="2.5" y="6" width="15" height="7.5" rx="1.5"/><path d="M5.5 13.5V17M8.5 13.5V17M11.5 13.5V17M14.5 13.5V17M6 9.2v1.6M9 9.2v1.6M12 9.2v1.6"/></svg>RAM</dt>
+              <dd class="spec-val" data-i18n="recRam">6 GB</dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-key"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="7.2"/><circle cx="10" cy="10" r="2.1"/></svg>DISK</dt>
+              <dd class="spec-val" data-i18n="recDisk">64 GB</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+      <p class="spec-foot" data-i18n="specFoot">* The GPU row is listed as no info in CharOS’s requirements.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-stripe" aria-hidden="true"></div>
+  <div class="wrap footer-inner">
+    <a class="footer-logo" href="index.html" data-i18n-aria="brandLabel" aria-label="Watermelon — CharOS">
+      <img src="assets/charos-lockup.png" width="184" height="196" alt="CharOS — an operating system by Watermelon" data-i18n-alt="charLogoAlt">
+    </a>
+    <nav class="footer-nav-wrap" aria-label="Footer navigation" data-i18n-aria="footNavLabel">
+      <ul class="footer-nav">
+        <li><a href="index.html" data-i18n="tabAbout">CharOS</a></li>
+        <li><a href="gallery.html" data-i18n="tabGallery">Gallery</a></li>
+        <li><a href="specs.html" data-i18n="tabSpecs">Specs</a></li>
+        <li><a href="support.html" data-i18n="tabSupport">Support</a></li>
+      </ul>
+    </nav>
+    <p class="footer-legal" data-i18n="footLegal">© 2026 Watermelon. CharOS is Watermelon’s first project. All rights reserved.</p>
+    <p class="footer-legal" data-i18n="footLicense">All Watermelon projects are released under the BSD-2 Clause License.</p>
+    <p class="footer-legal footer-credit" data-i18n="footCredit">Mac OS X 10.3 Panther screenshots: Apple Computer, Inc. (2003), via 512 Pixels.</p>
+    <hr class="footer-rule">
+    <div class="footer-maker">
+      <img src="assets/logo-full.webp" width="150" height="88" alt="Watermelon — Minimalism - real confused style" data-i18n-alt="footLogoAlt">
+    </div>
+    <div class="footer-meta-block">
+      <p class="footer-meta">Reddit: <a href="https://www.reddit.com/user/larrybackend/" target="_blank" rel="noopener noreferrer">@larrybackend</a></p>
+      <p class="footer-meta">Github: <a href="https://github.com/lrrbcknd" target="_blank" rel="noopener noreferrer">@lrrbcknd</a></p>
+      <p class="footer-meta">All projects of Watermelon secured by BSD-2 Clause License.</p>
+      <p class="footer-meta footer-love">i love dumplings &lt;3</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
