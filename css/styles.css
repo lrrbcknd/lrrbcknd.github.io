@@ -893,7 +893,7 @@ ul, ol { padding: 0; list-style: none; }
 .footer-logo { display: inline-block; border-radius: 8px; }
 .footer-logo img {
   display: block;
-  width: min(184px, 52vw);
+  width: min(220px, 58vw);
   height: auto;
   mix-blend-mode: multiply;
 }
